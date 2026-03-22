@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.1">
+  <diagram name="Page-1" id="7JIHFCkKip0K4wlwt9Xz">
+    <mxGraphModel dx="742" dy="383" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-19" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="445" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;b&gt;START&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="385" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-24" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="445.5" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Someone joining/leaving voice chat channel" vertex="1">
+          <mxGeometry height="60" width="120" x="385" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-38" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#f0a30a;strokeColor=#BD7000;" target="yzO_xjNmT-uyk4z8-oSf-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-41" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-35" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Joining&lt;div&gt;or Leaving?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="104" x="393" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-76" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="629" y="580" />
+            </Array>
+            <mxPoint x="629" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-37" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;Checking total time spend in the voice channel and with whom&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="385" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-39" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#66B2FF,#FFFFFF);" value="Leave" vertex="1">
+          <mxGeometry height="30" width="60" x="445" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-91" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-40" parent="1" style="whiteSpace=wrap;html=1;" value="Tracking the member&lt;div&gt;until the member&lt;/div&gt;&lt;div&gt;leaving voice channel&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-42" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#66B2FF,#FFFFFF);" value="Join" vertex="1">
+          <mxGeometry height="30" width="60" x="333" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-79" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="261" y="765" />
+            </Array>
+            <mxPoint x="368" y="765" as="sourcePoint" />
+            <mxPoint x="261" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-80" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-69">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="473" y="765" />
+            </Array>
+            <mxPoint x="368" y="765" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-49" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Total&amp;nbsp;&lt;div&gt;member in&amp;nbsp;&lt;/div&gt;&lt;div&gt;voice&amp;nbsp;&lt;/div&gt;&lt;div&gt;channel&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="100" x="318" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-81" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="371" y="895" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="1.5X Point&amp;nbsp;/ minute&lt;div&gt;for every pair&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="198" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-66" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#66B2FF,#FFFFFF);" value="&amp;lt; 3" vertex="1">
+          <mxGeometry height="30" width="60" x="271" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-82" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="371" y="895" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="1 Point / minute&lt;div&gt;for every pair&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="110" x="418" y="787.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-74" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#66B2FF,#FFFFFF);" value="&amp;gt; 3" vertex="1">
+          <mxGeometry height="30" width="60" x="401" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-94" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Update everyone pair points&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="314" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-84" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Update&amp;nbsp;&lt;div&gt;leaderboards&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="550" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-100" edge="1" parent="1" source="yzO_xjNmT-uyk4z8-oSf-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" target="yzO_xjNmT-uyk4z8-oSf-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-87" parent="1" style="whiteSpace=wrap;html=1;" value="Member leave" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="yzO_xjNmT-uyk4z8-oSf-97" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fillColor=#fad7ac;strokeColor=#b46504;" target="yzO_xjNmT-uyk4z8-oSf-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="368" y="765" as="sourcePoint" />
+            <mxPoint x="210" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
