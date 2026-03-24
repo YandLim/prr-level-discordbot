@@ -24,8 +24,8 @@ class UserStats(commands.Cog):
         pages = []
 
         if target:
-            target_user_id = target
-            sql_search = f"user1_id = {target_user_id} OR user2_id = {target_user_id} AND guild_id = {ctx.guild.id}" 
+            target_user_id = target.id
+            sql_search = f"(user1_id = {target_user_id} OR user2_id = {target_user_id}) AND guild_id = {ctx.guild.id}" 
         else:
             target_user_id = ctx.author.id
             sql_search = f"user1_id = {target_user_id} OR user2_id = {target_user_id}"
@@ -45,7 +45,7 @@ class UserStats(commands.Cog):
             data_chunk = database_data[i:i + per_page]  # ambil 5 data
             page_number = i // per_page + 1
             
-            embed = await self.stat.build_embed(ctx, data_chunk, page_number, total_pages, target_user_id)
+            embed = await self.stat.build_embed(ctx, self.bot, self.bot.get_user(target_user_id).display_name, data_chunk, page_number, total_pages, target_user_id)
             pages.append(embed)
 
         if len(database_data) < 6:

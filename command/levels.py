@@ -9,7 +9,7 @@ class LevelList(commands.Cog):
         self.levels = config.PRR_LEVELS
 
     @commands.command()
-    async def level_list(self, ctx):
+    async def levels(self, ctx):
         embed = await self.level_embed.levels(self.levels)
         await ctx.send(embed=embed)
 

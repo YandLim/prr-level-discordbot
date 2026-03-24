@@ -9,42 +9,42 @@ class Help(commands.Cog):
     async def help(self, ctx):
         embed = discord.Embed(
             title="📖  PRR Bot — Command List",
-            description="Prefix: **!**   |   Track your voice chat pairs & levels",
+            description="Prefix: **r!**   |   Track your voice chat pairs & levels",
             color=0x5865f2
         )
 
         embed.add_field(
-            name="!stats",
+            name="r!stats",
             value=(
                 "View all your pairs across every server\n"
-                "`!stats` `!stats @user`"
+                "`r!stats` `r!stats @user`"
             ),
             inline=False
         )
 
         embed.add_field(
-            name="!leaderboard",
+            name="r!leaderboard",
             value=(
                 "View top pairs in this server ranked by points\n"
-                "`!leaderboard`"
+                "`r!leaderboard`"
             ),
             inline=False
         )
 
         embed.add_field(
-            name="!levels",
+            name="r!levels",
             value=(
                 "View all PRR levels and their point thresholds\n"
-                "`!levels`"
+                "`r!levels`"
             ),
             inline=False
         )
 
         embed.add_field(
-            name="!setchannel",
+            name="r!setchannel",
             value=(
                 "Set the channel for level up notifications  🔒 Admin only\n"
-                "`!setchannel` `!setchannel #channel`"
+                "`r!setchannel` `r!setchannel #channel`"
             ),
             inline=False
         )

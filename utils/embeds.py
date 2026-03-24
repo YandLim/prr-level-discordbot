@@ -2,34 +2,34 @@ from utils import levels
 import discord
 
 class StatsEmbed:
-    async def user_name(self, ctx, data, target_user) -> tuple:
+    async def user_name(self, ctx, bot, data, target_user) -> tuple:
         user_id = target_user
         if user_id == data["user1_id"]:
             user2_nickname = ctx.guild.get_member(data["user2_id"]).display_name
             if not user2_nickname:
-                user2_nickname = await self.bot.fetch_user(data["user2_id"])
+                user2_nickname = await bot.fetch_user(data["user2_id"])
 
-            user1_nickname = self.bot.get_user(user_id).display_name
+            user1_nickname = bot.get_user(user_id).display_name
         
         else:
             user1_nickname = ctx.guild.get_member(data["user1_id"]).display_name
             if not user1_nickname:
-                user1_nickname = await self.bot.fetch_user(data["user1_id"])
+                user1_nickname = await bot.fetch_user(data["user1_id"])
                 
-            user2_nickname = self.bot.get_user(user_id).display_name
+            user2_nickname = bot.get_user(user_id).display_name
         return user1_nickname, user2_nickname
 
 
-    async def build_embed(self, ctx, user_data: dict, page: int, total_pages: int, user_target):
+    async def build_embed(self, ctx, bot, target_name: str, user_data: dict, page: int, total_pages: int, user_target):
         embed = discord.Embed(
-            title=self.bot.get_user(user_target).display_name,
+            title=target_name,
             description="PRR Stats — All Server",
             color=0xa78bfa
         )
 
         for pair in user_data:  # pairs = hasil fetchall(), 5 row per halaman
             level_data = levels.get_level(pair["points"])
-            user1_nickname, user2_nickname = await self.user_name(ctx, pair, user_target)
+            user1_nickname, user2_nickname = await self.user_name(ctx, bot, pair, user_target)
 
             embed.add_field(
                 name=f"{level_data['level_emoji']} {level_data['level_name']}",
