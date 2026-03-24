@@ -18,7 +18,7 @@ It's part productivity tracker, part friendship monument.
 
 ## ⚙️ Workflow
 
-![Flowchart](attachment/Discord_prr_bot.png)
+![Flowchart](attachment\Discord_prr_bot.png)
 
 ---
 
